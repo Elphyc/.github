@@ -1,53 +1,71 @@
-# 🌟 Elphyc
+# Elphyc
 
-> **Elphyc** is the spark for creative technology solutions that reform art, society, and daily life.
+> **Ignite. Reimagine. Fulfill.**  
+> We turn AI ideas into products — from strategy to execution.
 
-Elphyc is a software company on a mission to craft meaningful, beautiful, and powerful products that blend creativity with functionality. We develop tools that empower individuals, families, and communities — whether it's budgeting apps that bring people closer, or platforms that reimagine artistic expression through AI and interactivity.
-
----
-
-## 🧠 What We Do
-
-At Elphyc, we build innovative, user-centric apps at the intersection of **art**, **technology**, and **daily living**.
-
-### 🪙 [Coin Cuddles](https://coincuddles.com/)
-A shared budgeting app that makes managing money with loved ones simple, intuitive, and fair.  
-Track expenses, set shared goals, manage subscriptions, and stay financially connected.
-
-### 🧠 AI-Powered Tools *(R&D Phase)*
-We're exploring AI to enhance creative expression, wellness, and personal growth — including:
-- Smart wearable integrations
-- AI-driven story generators
-- Period tracking for queer and neurodivergent users
+Elphyc is a creative-technology studio based in Taipei. We design and build AI platforms, apps, and integrations that solve real problems and elevate user experiences.
 
 ---
 
-## 🌍 Our Vision
+## What We Do
 
-We believe:
-- Technology should feel human.
-- Art belongs in every product.
-- Everyone deserves tools that understand and reflect their unique world.
-
----
-
-## 👯 Team Elphyc
-
-- **Lou** – Full Stack Engineer, Product Designer, Tech Lead  
-- **Luna** – Content Strategist, Business Developer, Marketing & Research Lead
-
-Together, we brainstorm, build, and test every product — with love, chaos, and 18 plushies named *Elphy*.
+- **Platform** — AI-ready architecture, custom infra & APIs, data pipelines, auth/roles/tenancy  
+- **Apps** — Web & mobile, workflow-first UX, rapid iteration to measurable outcomes  
+- **AI Solutions & Integration** — Agents/copilots, orchestration & tools, automation, retrieval, fine-tuning & eval loops  
+- **R&D** — Hands-on experiments with new frameworks, prototyping early features, research → pilot bridges  
+- **End-to-End Products** — Discovery, build/test/reliability, go-live & handover  
+- **Zero-Infra / Serverless** — Cloud-native agents, observability, usage-based optimization  
+- **Strategy** — ROI mapping, roadmaps, data/compliance readiness, build-vs-buy  
+- **Productization** — Reliability pipelines, performance/cost tuning, security & access
 
 ---
 
-## 🔗 Links
+## Process
 
-- 🌐 Website: [elphyc.com](https://elphyc.com)
-- 📸 Instagram: [@elphyc](https://instagram.com/elphyc) *(Coming soon)*
-- 📬 Contact: hello@elphyc.com
+### Think — Strategy & Readiness
+- AI adoption consulting  
+- Technical roadmaps & ROI frameworks
+
+### Test — Prototyping & Validation
+- Rapid prototypes to prove feasibility and ROI  
+- Working demos in **6–8 weeks**
+
+### Build — Productization & Execution
+- Full agentic systems or AI copilots  
+- Reliability pipelines, integrations, dashboards
 
 ---
 
-## ✨ Support Us
+## How We Work
 
-If you believe in our vision and want to support indie, queer-led creative tech, share our work or just say hi 💌
+1. **Discover** — Scope, ROI, and success criteria  
+2. **Prototype** — Test the thesis fast with a working demo  
+3. **Build** — Ship reliable features into real workflows  
+4. **Scale** — Handover or continue as a managed partner
+
+---
+
+## Products & Experiments
+
+- **[Coin Cuddles](https://coincuddles.com/):** A shared budgeting app for couples, friends, and families — track expenses, manage subscriptions, and stay financially connected.
+
+---
+
+## Team
+
+- **Lou Chiang** — Co-founder & Tech Lead  
+  Platform engineering, scalable architecture, disciplined delivery
+
+- **Luna Luovula** — Co-founder & AI Architect  
+  Agentic systems, product architecture, end-to-end AI workflows
+
+---
+
+## Links
+
+- Website: https://elphyc.com/  
+- Services: https://elphyc.com/services  
+- Articles: https://elphyc.com/articles  
+- Contact: Contact@elphyc.com
+
+**Location:** Taipei, Taiwan • **Hours:** Mon–Fri 09:00–18:00
